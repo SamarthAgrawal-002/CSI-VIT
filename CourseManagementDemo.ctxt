@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=CourseManagementDemo
+comment0.text=\r\n\ Sample\ driver\ demonstrating\ usage.\r\n
+comment1.params=id\ name
+comment1.target=Course(java.lang.String,\ java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getId()
+comment3.params=
+comment3.target=java.lang.String\ getName()
+comment4.params=newName
+comment4.target=void\ rename(java.lang.String)
+comment5.params=
+comment5.target=java.util.Set\ getPrerequisites()
+comment6.params=prerequisiteId\ maxPrereqs
+comment6.target=boolean\ addPrerequisite(java.lang.String,\ int)
+comment7.params=prerequisiteId
+comment7.target=void\ removePrerequisite(java.lang.String)
+comment8.params=prerequisiteId
+comment8.target=void\ clearPrerequisite(java.lang.String)
+comment9.params=args
+comment9.target=void\ main(java.lang.String[])
+numComments=10
